@@ -1,0 +1,5 @@
+# Chỉ đưa trang web lên repo, bỏ qua mọi file khác trong thư mục
+/*
+!/.gitignore
+!/index.html
+!/Tong_hop_cong_thuc.html
